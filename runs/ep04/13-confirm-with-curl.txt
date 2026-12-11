@@ -1,0 +1,12 @@
+$ curl -X POST .../store/order -d '{"id": 501, "petId": 1, "quantity": 1}'   (no status)
+{"id":501,"petId":1,"quantity":1,"complete":false}   → 200
+$ curl .../store/inventory
+{"code":500,"message":"There was an error processing your request. It has been logged (ID: 711ae782d054019d)"}   → 500
+$ curl -X DELETE .../store/order/501
+   → 200
+$ curl .../store/inventory
+{"approved":50,"placed":100,"delivered":50}   → 200
+$ curl -X DELETE .../store/order/501   (again: it no longer exists)
+   → 200
+$ curl -X POST .../store/order -d '{"id": 502, "petId": 1, "quantity": 1, "status": "shipped"}'
+{"id":502,"petId":1,"quantity":1,"status":"shipped","complete":false}   → 200

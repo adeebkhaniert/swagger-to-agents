@@ -1,0 +1,60 @@
+
+X upload-success-message API tests adeebkhaniert/swagger-to-agents-ci-practice#2 · 47673943720
+Triggered via pull_request about 10 minutes ago
+
+JOBS
+X api-tests in 24s (ID 146159256730)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  ✓ Run actions/setup-node@v7
+  ✓ Run npm ci
+  X Run npx playwright test
+  ✓ Keep the test report
+  ✓ AI triage note
+  - Post Run actions/setup-node@v7
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+
+ANNOTATIONS
+X Process completed with exit code 1.
+api-tests: .github#100
+
+-   1 failed
+    api-tests/upload.spec.ts:4:1 › uploading an image gives a success message ──────────────────────
+  26 passed (6.7s)
+api-tests: .github#97
+
+X   1) api-tests/upload.spec.ts:4:1 › uploading an image gives a success message ─────────────────────
+    Error: expect(received).toMatchObject(expected)
+
+    - Expected  - 2
+    + Received  + 8
+
+      Object {
+    -   "code": 200,
+    -   "type": "unknown",
+    +   "id": 9164387149,
+    +   "name": "Rex",
+    +   "photoUrls": Array [
+    +     "https://example.com/rex.jpg",
+    +     "/tmp/inflector9220710655624791560.tmp",
+    +   ],
+    +   "status": "available",
+    +   "tags": Array [],
+      }
+
+      13 |   });
+      14 |   expect(response.status()).toBe(200);
+    > 15 |   expect(await response.json()).toMatchObject({ code: 200, type: "unknown" });
+         |                                 ^
+      16 | });
+      17 |
+        at /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/api-tests/upload.spec.ts:15:33
+api-tests: api-tests/upload.spec.ts#15
+
+
+ARTIFACTS
+playwright-report
+
+To see what failed, try: gh run view 47673943720 --log-failed
+View this run on GitHub: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47673943720

@@ -1,0 +1,2 @@
+Saved 19 cards, each with 768 numbers.
+First numbers of card 1 (PUT /pet): [ '-0.020', '0.000', '0.028', '-0.077', '0.009' ]

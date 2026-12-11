@@ -1,0 +1,23 @@
+# Practice repo: adeebkhaniert/swagger-to-agents-ci-practice (private)
+
+## Runs
+2026-12-06T16:36:31Z  47674074690  Agent experiment  try-agent-in-ci  push  success
+2026-12-06T16:35:16Z  47673943720  API tests  upload-success-message  pull_request  failure
+2026-12-06T16:35:04Z  47673922254  API tests  main  push  success
+2026-12-06T16:34:17Z  47673843019  API tests  homework-two-tags  pull_request  success
+2026-12-06T16:33:05Z  47673720543  API tests  homework-two-tags  pull_request  failure
+2026-12-06T16:32:17Z  47673638061  API tests  main  push  success
+
+## Pull requests
+#2  CLOSED  Test that uploading an image gives a success message
+#1  MERGED  Test two tags with a comma (episode 5 homework)
+
+## main
+fa65fe8 Merge pull request #1 from adeebkhaniert/homework-two-tags
+bb52956 Bug 9: two tags with a comma find nothing (checked by hand), mark the test as a known bug
+563f6eb Test two tags with a comma (episode 5 homework)
+e7ed9d7 Run the API tests in CI (step 11), with an AI triage note when they fail (step 12)
+9b004e4 Episodes 1-5: RAG from Swagger, chatbot, Playwright API framework, AI-written tests, the test agent
+
+## try-agent-in-ci
+728a3b1 Experiment: run the episode 5 agent in CI, with nobody to answer

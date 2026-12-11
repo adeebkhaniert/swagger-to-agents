@@ -1,0 +1,10 @@
+## AI triage note
+_Advice only. The AI can't change anything here. A human decides._
+
+1. Yes, the card says: "Multiple tags can be provided with comma separated strings."
+2. The test data is correct, but the API implementation of `findByTags` appears to ignore comma-separated values.
+3. Send `GET /pet/findByTags?tags=tag1,tag2` by hand to confirm it returns an empty list.
+
+Verdict: probably the API.
+Next step: Update the test to use repeated query parameters (`tags=tag1&tags=tag2`) if the API only supports that format, or log a bug against the API for failing to parse comma-separated strings as documented.
+

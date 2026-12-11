@@ -1,0 +1,63 @@
+▶ search finds the right card
+  ✔ "How do I add a new pet?" → POST /pet (488.28825ms)
+  ✔ "How do I cancel an order?" → DELETE /store/order/{orderId} (412.376ms)
+  ✔ "How do I log in?" → GET /user/login (420.312625ms)
+  ✔ "Show me all pets that are sold" → GET /pet/findByStatus (419.223375ms)
+  ✔ "How do I upload a photo of my pet?" → POST /pet/{petId}/uploadImage (421.418791ms)
+  ✔ "How many pets are available in the store?" → GET /store/inventory (441.641417ms)
+  ✔ "How do I add many users at once?" → POST /user/createWithList (419.020334ms)
+  ✔ "How do I find pets with a certain tag?" → GET /pet/findByTags (454.405541ms)
+✔ search finds the right card (3479.37325ms)
+▶ follow-up questions find the right card
+  ✔ "And how do I remove them?" after creating a user → DELETE /user/{username} (2989.753334ms)
+  ✖ "And how do I check on it later?" after placing an order → GET /store/order/{orderId} (1734.738875ms)
+✖ follow-up questions find the right card (4726.443041ms)
+▶ answers contain the key facts
+  ✔ names the endpoint for adding a pet (1692.728084ms)
+  ✔ lists the required fields for a new pet (1392.994709ms)
+  ✖ lists the status values you can search pets by (1668.934083ms)
+✖ answers contain the key facts (4755.935416ms)
+▶ refuses what the Swagger file doesn't cover
+  ✔ "How do I delete a user's credit card?" (3374.491875ms)
+  ✔ "How do I add several pets in one request?" (7117.435416ms)
+✔ refuses what the Swagger file doesn't cover (10492.474083ms)
+ℹ tests 15
+ℹ suites 4
+ℹ pass 13
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23569.120792
+
+✖ failing tests:
+
+test at tests/chatbot.test.ts:48:3
+✖ "And how do I check on it later?" after placing an order → GET /store/order/{orderId} (1734.738875ms)
+  AssertionError [ERR_ASSERTION]: searched for "How do I check on the status of a pet order later?", found POST /store/order | GET /store/inventory | GET /pet/findByStatus
+      at TestContext.<anonymous> (file:///.../swagger-to-agents/tests/chatbot.test.ts:52:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/chatbot.test.ts:68:3
+✖ lists the status values you can search pets by (1668.934083ms)
+  AssertionError [ERR_ASSERTION]: You can use the `status` parameter in the `GET /pet/findByStatus` endpoint to filter pets. The API documentation notes that multiple status values can be provided as comma-separated strings.
+      at TestContext.<anonymous> (file:///.../swagger-to-agents/tests/chatbot.test.ts:70:67)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

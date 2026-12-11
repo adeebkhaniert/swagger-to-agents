@@ -1,0 +1,11 @@
+Ask me about the Petstore API. Type "bye" to stop.
+
+You: 
+Bot: To create a new user, you should use the **POST /user** endpoint.
+(Cards used: POST /user | POST /user/createWithList | GET /user/{username})
+
+You: 
+Bot: I can't find that in the Swagger file.
+(Cards used: DELETE /pet/{petId} | DELETE /store/order/{orderId} | GET /user/logout)
+
+You: 

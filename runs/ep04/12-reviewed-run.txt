@@ -1,0 +1,77 @@
+
+Running 9 tests using 1 worker
+
+  ✓  1 api-tests/store.spec.ts:16:3 › Placing and reading orders › a new order can be placed and read back (1.7s)
+  ✓  2 api-tests/store.spec.ts:25:3 › Placing and reading orders › a deleted order is gone (1.8s)
+  ✓  3 api-tests/store.spec.ts:33:3 › Placing and reading orders › the inventory is a list of statuses and numbers (984ms)
+  ✘  4 api-tests/store.spec.ts:39:3 › Placing and reading orders › an order without a status doesn't break the inventory (1.5s)
+  ✓  5 api-tests/store.spec.ts:46:3 › Errors the Swagger file documents › an order ID that doesn't exist gives 404 (1.0s)
+  ✓  6 api-tests/store.spec.ts:50:3 › Errors the Swagger file documents › an order ID that isn't a number gives 400 (1.1s)
+  ✓  7 api-tests/store.spec.ts:54:3 › Errors the Swagger file documents › deleting with an ID that isn't a number gives 400 (1.0s)
+  ✘  8 api-tests/store.spec.ts:58:3 › Errors the Swagger file documents › deleting an order that doesn't exist gives 404 (1.0s)
+  ✘  9 api-tests/store.spec.ts:62:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (1.3s)
+
+
+  1) api-tests/store.spec.ts:39:3 › Placing and reading orders › an order without a status doesn't break the inventory 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+      39 |   test("an order without a status doesn't break the inventory", async ({ storeApi }) => {
+      40 |     await storeApi.placeOrder(newOrder({ status: undefined }));
+    > 41 |     expect((await storeApi.getInventory()).status()).toBe(200);
+         |                                                      ^
+      42 |   });
+      43 | });
+      44 |
+        at .../swagger-to-agents/api-tests/store.spec.ts:41:54
+
+    Error Context: test-results/store-Placing-and-reading--c26b4-doesn-t-break-the-inventory/error-context.md
+
+  2) api-tests/store.spec.ts:58:3 › Errors the Swagger file documents › deleting an order that doesn't exist gives 404 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 404
+    Received: 200
+
+      57 |
+      58 |   test("deleting an order that doesn't exist gives 404", async ({ storeApi }) => {
+    > 59 |     expect((await storeApi.deleteOrder(randomOrderId())).status()).toBe(404);
+         |                                                                    ^
+      60 |   });
+      61 |
+      62 |   test("a status outside the allowed list is rejected", async ({ storeApi }) => {
+        at .../swagger-to-agents/api-tests/store.spec.ts:59:68
+
+    Error Context: test-results/store-Errors-the-Swagger-f-2623a-hat-doesn-t-exist-gives-404/error-context.md
+
+  3) api-tests/store.spec.ts:62:3 › Errors the Swagger file documents › a status outside the allowed list is rejected 
+
+    Error: expected 400 or 422, but got 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+       at fixtures.ts:20
+
+      18 | export function expectRejected(response: APIResponse) {
+      19 |   const status = response.status();
+    > 20 |   expect([400, 422].includes(status), `expected 400 or 422, but got ${status}`).toBe(true);
+         |                                                                                 ^
+      21 | }
+      22 |
+        at expectRejected (.../swagger-to-agents/api-tests/fixtures.ts:20:81)
+        at .../swagger-to-agents/api-tests/store.spec.ts:63:5
+
+    Error Context: test-results/store-Errors-the-Swagger-f-e5b5a-he-allowed-list-is-rejected/error-context.md
+
+  3 failed
+    api-tests/store.spec.ts:39:3 › Placing and reading orders › an order without a status doesn't break the inventory 
+    api-tests/store.spec.ts:58:3 › Errors the Swagger file documents › deleting an order that doesn't exist gives 404 
+    api-tests/store.spec.ts:62:3 › Errors the Swagger file documents › a status outside the allowed list is rejected 
+  6 passed (12.4s)

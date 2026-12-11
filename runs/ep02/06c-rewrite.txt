@@ -1,0 +1,17 @@
+Ask me about the Petstore API. Type "bye" to stop.
+
+You: 
+Bot: To create a new user, you should use the **POST /user** endpoint.
+(Cards used: POST /user | POST /user/createWithList | GET /user/{username})
+
+You: (Searched for: And how do I remove a user?)
+
+Bot: To remove a user, you should use the **DELETE /user/{username}** endpoint.
+(Cards used: DELETE /user/{username} | POST /user | PUT /user/{username})
+
+You: (Searched for: What do I get back if the user does not exist?)
+
+Bot: If the user does not exist, you will receive a **404 User not found** response. I found this information in the **GET /user/{username}** endpoint.
+(Cards used: GET /user/{username} | DELETE /user/{username} | GET /user/login)
+
+You: 

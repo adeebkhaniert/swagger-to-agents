@@ -1,0 +1,9 @@
+Ask me about the Petstore API. Type "bye" to stop.
+
+You: 
+Bot: You can use the status values "available", "pending", or "sold" to find pets.
+
+I used the endpoint: `GET /pet/findByStatus`
+(Cards used: GET /pet/findByStatus | GET /pet/findByTags | GET /store/inventory)
+
+You: 

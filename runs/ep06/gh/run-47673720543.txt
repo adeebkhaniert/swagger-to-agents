@@ -1,0 +1,48 @@
+
+X homework-two-tags API tests adeebkhaniert/swagger-to-agents-ci-practice#1 · 47673720543
+Triggered via pull_request about 12 minutes ago
+
+JOBS
+X api-tests in 24s (ID 146158550759)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  ✓ Run actions/setup-node@v7
+  ✓ Run npm ci
+  X Run npx playwright test
+  ✓ Keep the test report
+  ✓ AI triage note
+  - Post Run actions/setup-node@v7
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+
+ANNOTATIONS
+X Process completed with exit code 1.
+api-tests: .github#75
+
+-   1 failed
+    api-tests/pet-more.spec.ts:38:3 › Additional pet endpoints › find by tags - two tags, separated by a comma 
+  25 passed (10.5s)
+api-tests: .github#72
+
+X   1) api-tests/pet-more.spec.ts:38:3 › Additional pet endpoints › find by tags - two tags, separated by a comma 
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: 5183637839
+    Received array: []
+
+      45 |     expect(response.status()).toBe(200);
+      46 |     const ids = (await response.json()).map((p: { id: number }) => p.id);
+    > 47 |     expect(ids).toContain(first.id);
+         |                 ^
+      48 |     expect(ids).toContain(second.id);
+      49 |   });
+      50 |
+        at /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/api-tests/pet-more.spec.ts:47:17
+api-tests: api-tests/pet-more.spec.ts#47
+
+
+ARTIFACTS
+playwright-report
+
+To see what failed, try: gh run view 47673720543 --log-failed
+View this run on GitHub: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47673720543

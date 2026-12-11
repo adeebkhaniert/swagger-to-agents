@@ -1,0 +1,13 @@
+{
+  "info.version": "1.0.27",
+  "paths./pet/{petId}/uploadImage.post.requestBody": {
+    "content": {
+      "application/octet-stream": {
+        "schema": {
+          "type": "string",
+          "format": "binary"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Swagger Petstore - OpenAPI 3.0 — 19 endpoints
+PUT /pet
+POST /pet
+GET /pet/findByStatus
+GET /pet/findByTags
+GET /pet/{petId}
+POST /pet/{petId}

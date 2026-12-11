@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "endpoint": "PUT /pet",
+    "text": "PUT /pet\nSummary: Update an existing pet.\nDescription: Update an existing pet by Id.\nRequest body (JSON):\n  - id (integer, optional)\n  - name (string, required)\n  - category (object, optional)\n  - photoUrls (list of string, required)\n  - tags (list of object, optional)\n  - status (string, optional, one of: available, pending, sold)\nResponse 200: Successful operation\nResponse 400: Invalid ID supplied\nResponse 404: Pet not found\nResponse 422: Validation exception\nResponse default: Unexpected error"
+  },
+  {
+    "id": 2,
+    "endpoint": "POST /pet",
+    "text": "POST /pet\nSummary: Add a new pet to the store.\nRequest body (JSON):\n  - id (integer, optional)\n  - name (string, required)\n  - category (object, optional)\n  - photoUrls (list of string, required)\n  - tags (list of object, optional)\n  - status (string, optional, one of: available, pending, sold)\nResponse 200: Successful operation\nResponse 400: Invalid input\nResponse 422: Validation exception\nResponse default: Unexpected error"
+  },
+  {
+    "id": 3,
+    "endpoint": "GET /pet/findByStatus",
+    "text": "GET /pet/findByStatus\nSummary: Finds Pets by status.\nDescription: Multiple status values can be provided with comma separated strings.\nParameter: status (in query, required) Status values that need to be considered for filter\nResponse 200: successful operation\nResponse 400: Invalid status value\nResponse default: Unexpected error"
+  },
+  {
+    "id": 4,
+    "endpoint": "GET /pet/findByTags",
+    "text": "GET /pet/findByTags\nSummary: Finds Pets by tags.\nDescription: Multiple tags can be provided with comma separated strings. Use tag1, tag2, tag3 for testing.\nParameter: tags (in query, required) Tags to filter by\nResponse 200: successful operation\nResponse 400: Invalid tag value\nResponse default: Unexpected error"
+  },
+  {
+    "id": 5,
+    "endpoint": "GET /pet/{petId}",
+    "text": "GET /pet/{petId}\nSummary: Find pet by ID.\nDescription: Returns a single pet.\nParameter: petId (in path, required) ID of pet to return\nResponse 200: successful operation\nResponse 400: Invalid ID supplied\nResponse 404: Pet not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 6,
+    "endpoint": "POST /pet/{petId}",
+    "text": "POST /pet/{petId}\nSummary: Updates a pet in the store with form data.\nDescription: Updates a pet resource based on the form data.\nParameter: petId (in path, required) ID of pet that needs to be updated\nParameter: name (in query, optional) Name of pet that needs to be updated\nParameter: status (in query, optional) Status of pet that needs to be updated\nResponse 200: successful operation\nResponse 400: Invalid input\nResponse default: Unexpected error"
+  },
+  {
+    "id": 7,
+    "endpoint": "DELETE /pet/{petId}",
+    "text": "DELETE /pet/{petId}\nSummary: Deletes a pet.\nDescription: Delete a pet.\nParameter: api_key (in header, optional) \nParameter: petId (in path, required) Pet id to delete\nResponse 200: Pet deleted\nResponse 400: Invalid pet value\nResponse default: Unexpected error"
+  },
+  {
+    "id": 8,
+    "endpoint": "POST /pet/{petId}/uploadImage",
+    "text": "POST /pet/{petId}/uploadImage\nSummary: Uploads an image.\nDescription: Upload image of the pet.\nParameter: petId (in path, required) ID of pet to update\nParameter: additionalMetadata (in query, optional) Additional Metadata\nResponse 200: successful operation\nResponse 400: No file uploaded\nResponse 404: Pet not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 9,
+    "endpoint": "GET /store/inventory",
+    "text": "GET /store/inventory\nSummary: Returns pet inventories by status.\nDescription: Returns a map of status codes to quantities.\nResponse 200: successful operation\nResponse default: Unexpected error"
+  },
+  {
+    "id": 10,
+    "endpoint": "POST /store/order",
+    "text": "POST /store/order\nSummary: Place an order for a pet.\nDescription: Place a new order in the store.\nRequest body (JSON):\n  - id (integer, optional)\n  - petId (integer, optional)\n  - quantity (integer, optional)\n  - shipDate (string, optional)\n  - status (string, optional, one of: placed, approved, delivered)\n  - complete (boolean, optional)\nResponse 200: successful operation\nResponse 400: Invalid input\nResponse 422: Validation exception\nResponse default: Unexpected error"
+  },
+  {
+    "id": 11,
+    "endpoint": "GET /store/order/{orderId}",
+    "text": "GET /store/order/{orderId}\nSummary: Find purchase order by ID.\nDescription: For valid response try integer IDs with value <= 5 or > 10. Other values will generate exceptions.\nParameter: orderId (in path, required) ID of order that needs to be fetched\nResponse 200: successful operation\nResponse 400: Invalid ID supplied\nResponse 404: Order not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 12,
+    "endpoint": "DELETE /store/order/{orderId}",
+    "text": "DELETE /store/order/{orderId}\nSummary: Delete purchase order by identifier.\nDescription: For valid response try integer IDs with value < 1000. Anything above 1000 or non-integers will generate API errors.\nParameter: orderId (in path, required) ID of the order that needs to be deleted\nResponse 200: order deleted\nResponse 400: Invalid ID supplied\nResponse 404: Order not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 13,
+    "endpoint": "POST /user",
+    "text": "POST /user\nSummary: Create user.\nDescription: This can only be done by the logged in user.\nRequest body (JSON):\n  - id (integer, optional)\n  - username (string, optional)\n  - firstName (string, optional)\n  - lastName (string, optional)\n  - email (string, optional)\n  - password (string, optional)\n  - phone (string, optional)\n  - userStatus (integer, optional)\nResponse 200: successful operation\nResponse default: Unexpected error"
+  },
+  {
+    "id": 14,
+    "endpoint": "POST /user/createWithList",
+    "text": "POST /user/createWithList\nSummary: Creates list of users with given input array.\nRequest body (JSON):\nResponse 200: Successful operation\nResponse default: Unexpected error"
+  },
+  {
+    "id": 15,
+    "endpoint": "GET /user/login",
+    "text": "GET /user/login\nSummary: Logs user into the system.\nDescription: Log into the system.\nParameter: username (in query, optional) The user name for login\nParameter: password (in query, optional) The password for login in clear text\nResponse 200: successful operation\nResponse 400: Invalid username/password supplied\nResponse default: Unexpected error"
+  },
+  {
+    "id": 16,
+    "endpoint": "GET /user/logout",
+    "text": "GET /user/logout\nSummary: Logs out current logged in user session.\nDescription: Log user out of the system.\nResponse 200: successful operation\nResponse default: Unexpected error"
+  },
+  {
+    "id": 17,
+    "endpoint": "GET /user/{username}",
+    "text": "GET /user/{username}\nSummary: Get user by user name.\nDescription: Get user detail based on username.\nParameter: username (in path, required) The name that needs to be fetched. Use user1 for testing\nResponse 200: successful operation\nResponse 400: Invalid username supplied\nResponse 404: User not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 18,
+    "endpoint": "PUT /user/{username}",
+    "text": "PUT /user/{username}\nSummary: Update user resource.\nDescription: This can only be done by the logged in user.\nParameter: username (in path, required) name that need to be deleted\nRequest body (JSON):\n  - id (integer, optional)\n  - username (string, optional)\n  - firstName (string, optional)\n  - lastName (string, optional)\n  - email (string, optional)\n  - password (string, optional)\n  - phone (string, optional)\n  - userStatus (integer, optional)\nResponse 200: successful operation\nResponse 400: bad request\nResponse 404: user not found\nResponse default: Unexpected error"
+  },
+  {
+    "id": 19,
+    "endpoint": "DELETE /user/{username}",
+    "text": "DELETE /user/{username}\nSummary: Delete user resource.\nDescription: This can only be done by the logged in user.\nParameter: username (in path, required) The name that needs to be deleted\nResponse 200: User deleted\nResponse 400: Invalid username supplied\nResponse 404: User not found\nResponse default: Unexpected error"
+  }
+]

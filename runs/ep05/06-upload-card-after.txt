@@ -1,0 +1,14 @@
+POST /pet/{petId}/uploadImage
+Summary: Uploads an image.
+Description: Upload image of the pet.
+Parameter: petId (in path, required) ID of pet to update
+Parameter: additionalMetadata (in query, optional) Additional Metadata
+Request body: application/octet-stream (the raw bytes of a file)
+Response 200: successful operation
+Response 400: No file uploaded
+Response 404: Pet not found
+Response default: Unexpected error
+Response 200 body (JSON):
+  - code (integer, optional)
+  - type (string, optional)
+  - message (string, optional)

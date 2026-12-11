@@ -1,0 +1,7 @@
+$ curl -X POST .../pet  -d {"id":1021804451,"photoUrls":["https://example.com/rex.jpg"]}      # no name
+{"id":1021804451,"photoUrls":["https://example.com/rex.jpg"],"tags":[]}
+HTTP 200
+
+$ curl -X POST .../pet  -d {"id":1021804452,"name":"Rex","photoUrls":[...],"status":"flying"}
+{"id":1021804452,"name":"Rex","photoUrls":["https://example.com/rex.jpg"],"tags":[],"status":"flying"}
+HTTP 200

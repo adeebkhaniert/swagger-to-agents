@@ -1,0 +1,10 @@
+$ curl https://petstore3.swagger.io/api/v3/pet/7414320259
+Pet not found  → 404
+$ curl -X POST https://petstore3.swagger.io/api/v3/pet  (a new pet: Rex, available)
+{"id":7414320259,"name":"Rex","photoUrls":["x"],"tags":[],"status":"available"}
+$ curl -X POST 'https://petstore3.swagger.io/api/v3/pet/7414320259?name=Bobby'
+{"id":7414320259,"name":"Bobby","photoUrls":["x"],"tags":[]}  → 200
+$ curl https://petstore3.swagger.io/api/v3/pet/7414320259
+{"id":7414320259,"name":"Bobby","photoUrls":["x"],"tags":[]}
+$ curl -X DELETE https://petstore3.swagger.io/api/v3/pet/7414320259
+Pet deleted  → 200

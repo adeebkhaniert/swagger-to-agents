@@ -1,0 +1,243 @@
+api-tests	Set up job	﻿2026-12-06T16:32:20.9395507Z Current runner version: '2.338.2'
+api-tests	Set up job	2026-12-06T16:32:20.9421781Z ##[group]Runner Image Provisioner
+api-tests	Set up job	2026-12-06T16:32:20.9422559Z Hosted Compute Agent
+api-tests	Set up job	2026-12-06T16:32:20.9423146Z Version: 20261111.635
+api-tests	Set up job	2026-12-06T16:32:20.9423717Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+api-tests	Set up job	2026-12-06T16:32:20.9424398Z Build Date: 2026-11-11T01:49:01Z
+api-tests	Set up job	2026-12-06T16:32:20.9425049Z Worker ID: {517e3b0e-2503-43d9-a25b-56d988fb1b86}
+api-tests	Set up job	2026-12-06T16:32:20.9425654Z Region: northcentralus
+api-tests	Set up job	2026-12-06T16:32:20.9426535Z Cloud: Azure
+api-tests	Set up job	2026-12-06T16:32:20.9427019Z ##[endgroup]
+api-tests	Set up job	2026-12-06T16:32:20.9428659Z ##[group]Operating System
+api-tests	Set up job	2026-12-06T16:32:20.9429226Z Ubuntu
+api-tests	Set up job	2026-12-06T16:32:20.9429671Z 26.04.1
+api-tests	Set up job	2026-12-06T16:32:20.9430182Z LTS
+api-tests	Set up job	2026-12-06T16:32:20.9430686Z ##[endgroup]
+api-tests	Set up job	2026-12-06T16:32:20.9431137Z ##[group]Runner Image
+api-tests	Set up job	2026-12-06T16:32:20.9431804Z Image: ubuntu-26.04
+api-tests	Set up job	2026-12-06T16:32:20.9432288Z Version: 20261129.15.1
+api-tests	Set up job	2026-12-06T16:32:20.9433270Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+api-tests	Set up job	2026-12-06T16:32:20.9435270Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+api-tests	Set up job	2026-12-06T16:32:20.9436330Z ##[endgroup]
+api-tests	Set up job	2026-12-06T16:32:20.9437357Z ##[group]GITHUB_TOKEN Permissions
+api-tests	Set up job	2026-12-06T16:32:20.9439328Z Contents: read
+api-tests	Set up job	2026-12-06T16:32:20.9439887Z Metadata: read
+api-tests	Set up job	2026-12-06T16:32:20.9440477Z ##[endgroup]
+api-tests	Set up job	2026-12-06T16:32:20.9442483Z Secret source: Actions
+api-tests	Set up job	2026-12-06T16:32:20.9443350Z Cache mode: write
+api-tests	Set up job	2026-12-06T16:32:20.9444042Z Prepare workflow directory
+api-tests	Set up job	2026-12-06T16:32:20.9741105Z Prepare all required actions
+api-tests	Set up job	2026-12-06T16:32:20.9821943Z Getting action download info
+api-tests	Set up job	2026-12-06T16:32:21.2372356Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+api-tests	Set up job	2026-12-06T16:32:21.3241645Z Download action repository 'actions/setup-node@v7' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+api-tests	Set up job	2026-12-06T16:32:21.7245015Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+api-tests	Set up job	2026-12-06T16:32:21.9496541Z Complete job name: api-tests
+api-tests	Run actions/checkout@v7	﻿2026-12-06T16:32:22.0059442Z ##[group]Run actions/checkout@v7
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0060009Z with:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0060407Z   repository: adeebkhaniert/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0065022Z   token: ***
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0065432Z   ssh-strict: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0065991Z   ssh-user: git
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0066461Z   persist-credentials: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0067021Z   clean: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0067537Z   sparse-checkout-cone-mode: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0068194Z   fetch-depth: 1
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0068718Z   fetch-tags: false
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0069263Z   show-progress: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0069769Z   lfs: false
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0070222Z   submodules: false
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0070802Z   set-safe-directory: true
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0071327Z   allow-unsafe-pr-checkout: false
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.0072110Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2132615Z Syncing repository: adeebkhaniert/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2135295Z ##[group]Getting Git version info
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2138106Z Working directory is '/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice'
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2139792Z [command]/usr/bin/git version
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2184094Z git version 2.56.1
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2218534Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2236108Z Temporarily overriding HOME='/home/runner/work/_temp/f3bad211-6085-4b1b-bebc-f33eeaa1d61f' before making global git config changes
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2238180Z Adding repository directory to the temporary git global config as a safe directory
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2245587Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2308567Z Deleting the contents of '/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice'
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2310833Z ##[group]Determining repository object format
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2312373Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2313259Z ##[group]Initializing the repository
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2331982Z [command]/usr/bin/git init /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2446274Z hint: Using 'master' as the name for the initial branch. This default branch name
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2467022Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2468716Z hint: to use in all of your new repositories, which will suppress this warning,
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2470010Z hint: call:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2470480Z hint:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2475570Z hint: 	git config --global init.defaultBranch <name>
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2476721Z hint:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2477523Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2478829Z hint: 'development'. The just-created branch can be renamed via this command:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2479922Z hint:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2480496Z hint: 	git branch -m <name>
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2481111Z hint:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2481928Z hint: Disable this message with "git config set advice.defaultBranchName false"
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2488021Z Initialized empty Git repository in /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git/
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2497162Z [command]/usr/bin/git remote add origin https://github.com/adeebkhaniert/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2599529Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2600681Z ##[group]Disabling automatic garbage collection
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2657304Z [command]/usr/bin/git config --local gc.auto 0
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2717059Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2722547Z ##[group]Setting up auth
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2723389Z Removing SSH command configuration
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2728044Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.2735499Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3160868Z Removing HTTP extra header
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3166347Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3198302Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3431170Z Removing includeIf entries pointing to credentials config files
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3432647Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3459107Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3699133Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3735582Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git.path /home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3764442Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3795667Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3823653Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3850977Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3852099Z ##[group]Fetching the repository
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.3857100Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e7ed9d7df86d9cee7ed916d104128ad5fb7b5b57:refs/remotes/origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8142174Z From https://github.com/adeebkhaniert/swagger-to-agents-ci-practice
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8143528Z  * [new ref]         e7ed9d7df86d9cee7ed916d104128ad5fb7b5b57 -> origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8146841Z [command]/usr/bin/git branch --list --remote origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8147151Z   origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8153516Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8185121Z e7ed9d7df86d9cee7ed916d104128ad5fb7b5b57
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8192124Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8192549Z ##[group]Determining the checkout info
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8193002Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8196106Z [command]/usr/bin/git sparse-checkout disable
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8255185Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8293438Z ##[group]Checking out the ref
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8297075Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8426073Z Switched to a new branch 'main'
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8442231Z branch 'main' set up to track 'origin/main'.
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8484072Z ##[endgroup]
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8514460Z [command]/usr/bin/git log -1 --format=%H
+api-tests	Run actions/checkout@v7	2026-12-06T16:32:22.8545521Z e7ed9d7df86d9cee7ed916d104128ad5fb7b5b57
+api-tests	Run actions/setup-node@v7	﻿2026-12-06T16:32:22.8852884Z ##[group]Run actions/setup-node@v7
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8853284Z with:
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8853612Z   node-version: 22
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8853900Z   cache: npm
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8854106Z   check-latest: false
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8854286Z   allow-alpha: false
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8856439Z   token: ***
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8856772Z   package-manager-cache: true
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:22.8857054Z ##[endgroup]
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.0127719Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.1020266Z ##[group]Environment details
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.4180224Z node: v22.23.5
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.4181016Z npm: 10.9.9
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.4181829Z yarn: 1.22.22
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.4183786Z ##[endgroup]
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.4188077Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.5507437Z /home/runner/.npm
+api-tests	Run actions/setup-node@v7	2026-12-06T16:32:23.6676533Z npm cache is not found
+api-tests	Run npm ci	﻿2026-12-06T16:32:23.6801849Z ##[group]Run npm ci
+api-tests	Run npm ci	2026-12-06T16:32:23.6802062Z ^[[36;1mnpm ci^[[0m
+api-tests	Run npm ci	2026-12-06T16:32:23.6836645Z shell: /usr/bin/bash -e {0}
+api-tests	Run npm ci	2026-12-06T16:32:23.6836820Z ##[endgroup]
+api-tests	Run npm ci	2026-12-06T16:32:25.5519177Z 
+api-tests	Run npm ci	2026-12-06T16:32:25.5537744Z added 12 packages, and audited 13 packages in 2s
+api-tests	Run npm ci	2026-12-06T16:32:25.5538305Z 
+api-tests	Run npm ci	2026-12-06T16:32:25.5538879Z 1 package is looking for funding
+api-tests	Run npm ci	2026-12-06T16:32:25.5539369Z   run `npm fund` for details
+api-tests	Run npm ci	2026-12-06T16:32:25.5539611Z 
+api-tests	Run npm ci	2026-12-06T16:32:25.5918513Z found 0 vulnerabilities
+api-tests	Run npx playwright test	﻿2026-12-06T16:32:25.5948198Z ##[group]Run npx playwright test
+api-tests	Run npx playwright test	2026-12-06T16:32:25.5948422Z ^[[36;1mnpx playwright test^[[0m
+api-tests	Run npx playwright test	2026-12-06T16:32:25.5975482Z shell: /usr/bin/bash -e {0}
+api-tests	Run npx playwright test	2026-12-06T16:32:25.5975662Z ##[endgroup]
+api-tests	Run npx playwright test	2026-12-06T16:32:26.5731000Z 
+api-tests	Run npx playwright test	2026-12-06T16:32:26.5732074Z Running 25 tests using 1 worker
+api-tests	Run npx playwright test	2026-12-06T16:32:26.5732596Z 
+api-tests	Run npx playwright test	2026-12-06T16:32:27.2270468Z   ✓   1 api-tests/pet-more.spec.ts:28:3 › Additional pet endpoints › find by tags - success (281ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:27.3667722Z   ✓   2 api-tests/pet-more.spec.ts:38:3 › Additional pet endpoints › find by tags - error (126ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:27.5667892Z   ✘   3 api-tests/pet-more.spec.ts:43:3 › Additional pet endpoints › update pet with form data - name only (191ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:27.7184223Z   ✘   4 api-tests/pet-more.spec.ts:56:3 › Additional pet endpoints › update pet with form data - status only (141ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:27.8700387Z   ✘   5 api-tests/pet-more.spec.ts:69:3 › Additional pet endpoints › upload image - success (144ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.0171202Z   ✓   6 api-tests/pet-more.spec.ts:82:3 › Additional pet endpoints › upload image - error (no file) (140ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.1428290Z   ✓   7 api-tests/pet-more.spec.ts:90:3 › Additional pet endpoints › upload image - error (not found) (118ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.3292626Z   ✓   8 api-tests/pet.spec.ts:6:3 › Adding and reading pets › a new pet can be read back (173ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.5386834Z   ✓   9 api-tests/pet.spec.ts:15:3 › Adding and reading pets › a pet's status can be changed (203ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.7036104Z   ✓  10 api-tests/pet.spec.ts:24:3 › Adding and reading pets › a deleted pet is gone (158ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.8856058Z   ✓  11 api-tests/pet.spec.ts:32:3 › Adding and reading pets › find by status includes our pet (174ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:28.9876456Z   ✓  12 api-tests/pet.spec.ts:44:3 › Errors the Swagger file documents › an ID that doesn't exist gives 404 (96ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.1053500Z   ✓  13 api-tests/pet.spec.ts:48:3 › Errors the Swagger file documents › an ID that isn't a number gives 400 (112ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.2177569Z   ✓  14 api-tests/pet.spec.ts:52:3 › Errors the Swagger file documents › an unknown status in the search gives 400 (107ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.3423993Z   ✘  15 api-tests/pet.spec.ts:56:3 › Errors the Swagger file documents › a pet without a name is rejected (118ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.4810260Z   ✘  16 api-tests/pet.spec.ts:61:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (132ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.6303905Z   ✓  17 api-tests/store.spec.ts:16:3 › Placing and reading orders › a new order can be placed and read back (137ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.7907548Z   ✓  18 api-tests/store.spec.ts:25:3 › Placing and reading orders › a deleted order is gone (154ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:29.9142627Z   ✓  19 api-tests/store.spec.ts:33:3 › Placing and reading orders › the inventory is a list of statuses and numbers (118ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.0794088Z   ✘  20 api-tests/store.spec.ts:39:3 › Placing and reading orders › an order without a status doesn't break the inventory (157ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.1877868Z   ✓  21 api-tests/store.spec.ts:47:3 › Errors the Swagger file documents › an order ID that doesn't exist gives 404 (102ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.2742352Z   ✓  22 api-tests/store.spec.ts:51:3 › Errors the Swagger file documents › an order ID that isn't a number gives 400 (81ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.4177529Z   ✓  23 api-tests/store.spec.ts:55:3 › Errors the Swagger file documents › deleting with an ID that isn't a number gives 400 (137ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.5179764Z   ✘  24 api-tests/store.spec.ts:59:3 › Errors the Swagger file documents › deleting an order that doesn't exist gives 404 (94ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.6330321Z   ✘  25 api-tests/store.spec.ts:64:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (107ms)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.6477004Z 
+api-tests	Run npx playwright test	2026-12-06T16:32:30.6496853Z   25 passed (4.3s)
+api-tests	Run npx playwright test	2026-12-06T16:32:30.6513389Z ##[notice]  25 passed (4.3s)
+api-tests	Keep the test report	﻿2026-12-06T16:32:30.7002426Z ##[group]Run actions/upload-artifact@v7
+api-tests	Keep the test report	2026-12-06T16:32:30.7002634Z with:
+api-tests	Keep the test report	2026-12-06T16:32:30.7002751Z   name: playwright-report
+api-tests	Keep the test report	2026-12-06T16:32:30.7002885Z   path: playwright-report/
+api-tests	Keep the test report	2026-12-06T16:32:30.7003021Z   if-no-files-found: warn
+api-tests	Keep the test report	2026-12-06T16:32:30.7003150Z   compression-level: 6
+api-tests	Keep the test report	2026-12-06T16:32:30.7003265Z   overwrite: false
+api-tests	Keep the test report	2026-12-06T16:32:30.7003384Z   include-hidden-files: false
+api-tests	Keep the test report	2026-12-06T16:32:30.7003519Z   archive: true
+api-tests	Keep the test report	2026-12-06T16:32:30.7003630Z ##[endgroup]
+api-tests	Keep the test report	2026-12-06T16:32:30.8259692Z With the provided path, there will be 9 files uploaded
+api-tests	Keep the test report	2026-12-06T16:32:30.8260495Z Artifact name is valid!
+api-tests	Keep the test report	2026-12-06T16:32:30.8260978Z Root directory input is valid!
+api-tests	Keep the test report	2026-12-06T16:32:31.0687179Z Uploading artifact: playwright-report.zip
+api-tests	Keep the test report	2026-12-06T16:32:31.0712546Z Beginning upload of artifact content to blob storage
+api-tests	Keep the test report	2026-12-06T16:32:31.3524644Z Uploaded bytes 219080
+api-tests	Keep the test report	2026-12-06T16:32:31.3869956Z Finished uploading artifact content to blob storage!
+api-tests	Keep the test report	2026-12-06T16:32:31.3872105Z SHA256 digest of uploaded artifact is bff0e218076473f775f9a284ebe816821a0d3afed69a567200e7ce6a2c43c1c1
+api-tests	Keep the test report	2026-12-06T16:32:31.3873369Z Finalizing artifact upload
+api-tests	Keep the test report	2026-12-06T16:32:31.8011981Z Artifact playwright-report successfully finalized. Artifact ID 15997931080
+api-tests	Keep the test report	2026-12-06T16:32:31.8012668Z Artifact playwright-report has been successfully uploaded! Final size is 219080 bytes. Artifact ID is 15997931080
+api-tests	Keep the test report	2026-12-06T16:32:31.8013439Z Artifact download URL: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47673638061/artifacts/15997931080
+api-tests	Post Run actions/setup-node@v7	﻿2026-12-06T16:32:31.8165703Z Post job cleanup.
+api-tests	Post Run actions/setup-node@v7	2026-12-06T16:32:31.9207663Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice --files-from manifest.txt --use-compress-program zstdmt
+api-tests	Post Run actions/setup-node@v7	2026-12-06T16:32:32.4082780Z Sent 7745857 of 7745857 (100.0%), 21.0 MBs/sec
+api-tests	Post Run actions/setup-node@v7	2026-12-06T16:32:32.5803630Z Cache saved with the key: node-cache-Linux-x64-npm-248eac2ea253355e36a4587ff1c378a8b943f2ec52a0ded81fa3041c7da86817
+api-tests	Post Run actions/checkout@v7	﻿2026-12-06T16:32:32.5937855Z Post job cleanup.
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6588246Z [command]/usr/bin/git version
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6667420Z git version 2.56.1
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6704622Z Temporarily overriding HOME='/home/runner/work/_temp/2c5027d0-673d-407d-89a3-a89448eedb8f' before making global git config changes
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6705517Z Adding repository directory to the temporary git global config as a safe directory
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6706440Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6786704Z Removing SSH command configuration
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6803705Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.6805236Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7210468Z Removing HTTP extra header
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7211338Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7290072Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7654757Z Removing includeIf entries pointing to credentials config files
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7660133Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7691882Z includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7692997Z includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git/worktrees/*.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7693833Z includeif.gitdir:/github/workspace/.git.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7694423Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7698541Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7721831Z /home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7731102Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-955c3954\-ed60\-4a38\-83e4\-5afd7e568704\.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7765609Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git/worktrees/*.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7790993Z /home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7798870Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/swagger-to-agents-ci-practice/swagger-to-agents-ci-practice/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-955c3954\-ed60\-4a38\-83e4\-5afd7e568704\.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7838180Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7861174Z /github/runner_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7867980Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-955c3954\-ed60\-4a38\-83e4\-5afd7e568704\.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7898606Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7922557Z /github/runner_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7931742Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-955c3954\-ed60\-4a38\-83e4\-5afd7e568704\.config
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.7987728Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+api-tests	Post Run actions/checkout@v7	2026-12-06T16:32:32.8290972Z Removing credentials config '/home/runner/work/_temp/git-credentials-955c3954-ed60-4a38-83e4-5afd7e568704.config'
+api-tests	Complete job	﻿2026-12-06T16:32:32.8549644Z Cleaning up orphan processes

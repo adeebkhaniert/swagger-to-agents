@@ -1,0 +1,14 @@
+
+Running 9 tests using 1 worker
+
+  ✓  1 api-tests/pet.spec.ts:6:3 › Adding and reading pets › a new pet can be read back (2.1s)
+  ✓  2 api-tests/pet.spec.ts:15:3 › Adding and reading pets › a pet's status can be changed (2.3s)
+  ✓  3 api-tests/pet.spec.ts:24:3 › Adding and reading pets › a deleted pet is gone (2.6s)
+  ✓  4 api-tests/pet.spec.ts:32:3 › Adding and reading pets › find by status includes our pet (2.1s)
+  ✓  5 api-tests/pet.spec.ts:44:3 › Errors the Swagger file documents › an ID that doesn't exist gives 404 (1.6s)
+  ✓  6 api-tests/pet.spec.ts:48:3 › Errors the Swagger file documents › an ID that isn't a number gives 400 (1.1s)
+  ✓  7 api-tests/pet.spec.ts:52:3 › Errors the Swagger file documents › an unknown status in the search gives 400 (1.3s)
+  ✘  8 api-tests/pet.spec.ts:56:3 › Errors the Swagger file documents › a pet without a name is rejected (1.6s)
+  ✘  9 api-tests/pet.spec.ts:61:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (1.5s)
+
+  9 passed (16.5s)

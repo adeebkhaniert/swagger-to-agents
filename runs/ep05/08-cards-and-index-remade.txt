@@ -1,0 +1,6 @@
+$ node src/02-make-cards.ts
+Made 19 cards. Here is card 2:
+(card 2 is POST /pet, unchanged; only the POST /pet/{petId}/uploadImage card changed, see 06-upload-card-*.txt)
+$ node --env-file=.env src/03-embed.ts
+Saved 19 cards, each with 768 numbers.
+First numbers of card 1 (PUT /pet): [ '-0.020', '0.000', '0.028', '-0.077', '0.009' ]

@@ -1,0 +1,9 @@
+
+✓ try-agent-in-ci Agent experiment · 47674074690
+Triggered via push about 8 minutes ago
+
+JOBS
+✓ agent in 56s (ID 146159664803)
+
+For more information about the job, try: gh run view --job=146159664803
+View this run on GitHub: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47674074690

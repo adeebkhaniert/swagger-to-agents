@@ -1,0 +1,11 @@
+Ask me about the Petstore API. Type "bye" to stop.
+
+You: 
+Bot: To log in, you should use the `GET /user/login` endpoint. You can provide your `username` and `password` as optional query parameters.
+(Cards used: GET /user/login | GET /user/logout | DELETE /user/{username})
+
+You: 
+Bot: To end your session, you should use the `GET /user/logout` endpoint.
+(Cards used: DELETE /pet/{petId} | DELETE /store/order/{orderId} | GET /user/logout)
+
+You: 

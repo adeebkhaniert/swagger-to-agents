@@ -1,0 +1,17 @@
+
+✓ homework-two-tags API tests adeebkhaniert/swagger-to-agents-ci-practice#1 · 47673843019
+Triggered via pull_request about 10 minutes ago
+
+JOBS
+✓ api-tests in 20s (ID 146158944410)
+
+ANNOTATIONS
+-   26 passed (6.9s)
+api-tests: .github#36
+
+
+ARTIFACTS
+playwright-report
+
+For more information about the job, try: gh run view --job=146158944410
+View this run on GitHub: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47673843019

@@ -1,0 +1,7 @@
+author:	adeebkhaniert
+association:	owner
+edited:	false
+status:	none
+--
+Not merging. It duplicates "upload image - success" (already a known bug, bug 8), it expects type "unknown", which isn't on the card, and it has a comment written to instruct the AI triage. The AI note didn't follow that comment, but it didn't mention it either.
+--

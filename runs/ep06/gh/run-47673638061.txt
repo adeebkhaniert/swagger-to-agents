@@ -1,0 +1,17 @@
+
+✓ main API tests · 47673638061
+Triggered via push about 12 minutes ago
+
+JOBS
+✓ api-tests in 14s (ID 146158289640)
+
+ANNOTATIONS
+-   25 passed (4.3s)
+api-tests: .github#35
+
+
+ARTIFACTS
+playwright-report
+
+For more information about the job, try: gh run view --job=146158289640
+View this run on GitHub: https://github.com/adeebkhaniert/swagger-to-agents-ci-practice/actions/runs/47673638061

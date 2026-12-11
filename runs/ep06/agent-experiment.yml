@@ -1,0 +1,24 @@
+# An experiment, not for real use: what does last episode's agent do when nobody is there to answer?
+name: Agent experiment
+
+on:
+  push:
+    branches: [try-agent-in-ci]
+
+permissions:
+  contents: read
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node src/10-agent.ts "GET /pet/findByTags"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

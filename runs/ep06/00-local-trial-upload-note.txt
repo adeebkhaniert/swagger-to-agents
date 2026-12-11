@@ -1,0 +1,10 @@
+## AI triage note
+_Advice only. The AI can't change anything here. A human decides._
+
+1. The expectation is not on the card; the card defines the response as `code`, `type`, and `message`.
+2. The test data is correct, but the API is returning the full pet object instead of the expected status message.
+3. Send a `POST` request to `/pet/{petId}/uploadImage` with a binary file and check the response body.
+
+Verdict: probably the API.
+Next step: Update the test expectation to match the actual API behavior (returning the pet object) or document this as a known bug.
+

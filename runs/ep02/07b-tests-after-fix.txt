@@ -1,0 +1,31 @@
+▶ search finds the right card
+  ✔ "How do I add a new pet?" → POST /pet (509.981916ms)
+  ✔ "How do I cancel an order?" → DELETE /store/order/{orderId} (425.589625ms)
+  ✔ "How do I log in?" → GET /user/login (485.014792ms)
+  ✔ "Show me all pets that are sold" → GET /pet/findByStatus (525.335459ms)
+  ✔ "How do I upload a photo of my pet?" → POST /pet/{petId}/uploadImage (523.647417ms)
+  ✔ "How many pets are available in the store?" → GET /store/inventory (1213.437375ms)
+  ✔ "How do I add many users at once?" → POST /user/createWithList (421.745625ms)
+  ✔ "How do I find pets with a certain tag?" → GET /pet/findByTags (1023.174708ms)
+✔ search finds the right card (5130.367208ms)
+▶ follow-up questions find the right card
+  ✔ "And how do I remove them?" after creating a user → DELETE /user/{username} (1578.491334ms)
+  ✔ "And how do I check on it later?" after placing an order → GET /store/order/{orderId} (5748.316125ms)
+✔ follow-up questions find the right card (7327.326666ms)
+▶ answers contain the key facts
+  ✔ names the endpoint for adding a pet (5766.624458ms)
+  ✔ lists the required fields for a new pet (1631.8735ms)
+  ✔ lists the status values you can search pets by (2893.908791ms)
+✔ answers contain the key facts (10293.020708ms)
+▶ refuses what the Swagger file doesn't cover
+  ✔ "How do I delete a user's credit card?" (1354.836708ms)
+  ✔ "How do I add several pets in one request?" (1540.1165ms)
+✔ refuses what the Swagger file doesn't cover (2895.761959ms)
+ℹ tests 15
+ℹ suites 4
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25721.959792

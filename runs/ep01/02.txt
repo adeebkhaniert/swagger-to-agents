@@ -1,0 +1,15 @@
+Made 19 cards. Here is card 2:
+
+POST /pet
+Summary: Add a new pet to the store.
+Request body (JSON):
+  - id (integer, optional)
+  - name (string, required)
+  - category (object, optional)
+  - photoUrls (list of string, required)
+  - tags (list of object, optional)
+  - status (string, optional, one of: available, pending, sold)
+Response 200: Successful operation
+Response 400: Invalid input
+Response 422: Validation exception
+Response default: Unexpected error

@@ -157,6 +157,10 @@ To run the episode files yourself: put `GEMINI_API_KEY=your-key-here` in `.env`,
 
 **If a test fails that you didn't touch:** the tests call the public Petstore demo server, which anyone can change and which sometimes breaks. In December 2026, `GET /pet/findByTags` answered 500 for every tag, so "find by tags - success" fails. That is the server, not your setup, and it's why the nightly run is paused. Check it with `curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1"`. The known API bugs from the videos are listed in `bugs.md`; their tests are tagged to fail on purpose.
 
+### The run logs (`runs/`)
+
+The real output from the runs you see in the videos, one folder per episode: `runs/ep01` to `runs/ep06`. The file names follow the order of the video. Some files are the "before" version of something we fixed in that episode (for example `runs/ep02/02-make-cards-before-fix.ts`). Episode 6's GitHub runs and pull requests were in a private practice repository, so links to it in those logs won't open; the logs themselves are complete.
+
 ### What's in `kit/`
 
 | File | Job |

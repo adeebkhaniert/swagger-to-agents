@@ -1,0 +1,3 @@
+https://petstore3.swagger.io/pet
+https://petstore3.swagger.io/api/pet
+https://petstore3.swagger.io/api/v3/pet

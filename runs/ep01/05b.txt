@@ -1,0 +1,5 @@
+Question: How do I delete a user's credit card?
+
+I can't find that in the Swagger file.
+
+Cards used: DELETE /user/{username} | GET /user/logout | PUT /user/{username}

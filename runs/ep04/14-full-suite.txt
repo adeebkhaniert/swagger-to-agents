@@ -1,0 +1,23 @@
+
+Running 18 tests using 2 workers
+
+  ✓   2 api-tests/store.spec.ts:16:3 › Placing and reading orders › a new order can be placed and read back (1.6s)
+  ✓   1 api-tests/pet.spec.ts:6:3 › Adding and reading pets › a new pet can be read back (1.7s)
+  ✓   3 api-tests/store.spec.ts:25:3 › Placing and reading orders › a deleted order is gone (1.8s)
+  ✓   4 api-tests/pet.spec.ts:15:3 › Adding and reading pets › a pet's status can be changed (1.8s)
+  ✓   5 api-tests/store.spec.ts:33:3 › Placing and reading orders › the inventory is a list of statuses and numbers (983ms)
+  ✓   6 api-tests/pet.spec.ts:24:3 › Adding and reading pets › a deleted pet is gone (1.7s)
+  ✘   7 api-tests/store.spec.ts:39:3 › Placing and reading orders › an order without a status doesn't break the inventory (1.5s)
+  ✓   8 api-tests/pet.spec.ts:32:3 › Adding and reading pets › find by status includes our pet (1.4s)
+  ✓   9 api-tests/store.spec.ts:47:3 › Errors the Swagger file documents › an order ID that doesn't exist gives 404 (969ms)
+  ✓  10 api-tests/pet.spec.ts:44:3 › Errors the Swagger file documents › an ID that doesn't exist gives 404 (940ms)
+  ✓  11 api-tests/store.spec.ts:51:3 › Errors the Swagger file documents › an order ID that isn't a number gives 400 (963ms)
+  ✓  12 api-tests/pet.spec.ts:48:3 › Errors the Swagger file documents › an ID that isn't a number gives 400 (962ms)
+  ✓  13 api-tests/store.spec.ts:55:3 › Errors the Swagger file documents › deleting with an ID that isn't a number gives 400 (986ms)
+  ✓  14 api-tests/pet.spec.ts:52:3 › Errors the Swagger file documents › an unknown status in the search gives 400 (1.3s)
+  ✘  15 api-tests/store.spec.ts:59:3 › Errors the Swagger file documents › deleting an order that doesn't exist gives 404 (1.2s)
+  ✘  16 api-tests/pet.spec.ts:56:3 › Errors the Swagger file documents › a pet without a name is rejected (1.5s)
+  ✘  17 api-tests/store.spec.ts:64:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (1.5s)
+  ✘  18 api-tests/pet.spec.ts:61:3 › Errors the Swagger file documents › a status outside the allowed list is rejected (1.5s)
+
+  18 passed (13.3s)

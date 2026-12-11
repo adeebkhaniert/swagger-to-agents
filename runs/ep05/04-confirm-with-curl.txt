@@ -1,0 +1,17 @@
+$ curl https://petstore3.swagger.io/api/v3/pet/5748639129
+Pet not found  → 404
+$ curl -X POST https://petstore3.swagger.io/api/v3/pet  (our pet: Rex, available)
+{"id":5748639129,"name":"Rex","photoUrls":["https://example.com/rex.jpg"],"tags":[],"status":"available"}  → 200
+$ curl -X POST 'https://petstore3.swagger.io/api/v3/pet/5748639129?status=sold'      (bug 6)
+No Name provided. Try again?  → 400
+$ curl -X POST 'https://petstore3.swagger.io/api/v3/pet/5748639129?name=Bobby'      (bug 7)
+{"id":5748639129,"name":"Bobby","photoUrls":["https://example.com/rex.jpg"],"tags":[]}  → 200
+$ curl -X POST https://petstore3.swagger.io/api/v3/pet/5748639129/uploadImage --data-binary 'fake image' -H 'Content-Type: application/octet-stream'   (bug 8)
+{"id":5748639129,"name":"Bobby","photoUrls":["https://example.com/rex.jpg","/tmp/inflector15858051513480546469.tmp"],"tags":[]}  → 200
+$ curl -X DELETE https://petstore3.swagger.io/api/v3/pet/5748639129
+Pet deleted  → 200
+
+$ curl 'https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1,tag2'
+[]  → 200
+$ curl 'https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1&tags=tag2' | count
+8 pets

@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 api-tests/zz-temp.spec.ts:2:1 › pretend the bug was fixed (2ms)
+
+
+  1) api-tests/zz-temp.spec.ts:2:1 › pretend the bug was fixed ─────────────────────────────────────
+
+    Expected to fail, but passed.
+
+  1 failed
+    api-tests/zz-temp.spec.ts:2:1 › pretend the bug was fixed ──────────────────────────────────────

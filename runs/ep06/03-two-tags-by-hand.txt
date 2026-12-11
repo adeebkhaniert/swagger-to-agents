@@ -1,0 +1,6 @@
+$ curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1,tag2"
+[]  → 200
+$ curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1&tags=tag2" | count
+6 pets
+$ curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1" | count
+2 pets

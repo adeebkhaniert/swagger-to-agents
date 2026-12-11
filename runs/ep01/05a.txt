@@ -1,0 +1,16 @@
+Question: What fields do I need to send to create a new pet, and which ones are required?
+
+(AI server busy, trying again in 10 seconds...)
+(AI server busy, trying again in 20 seconds...)
+(AI server busy, trying again in 30 seconds...)
+To create a new pet, you should use the **POST /pet** endpoint.
+
+The fields you can send are:
+*   **id** (integer, optional)
+*   **name** (string, **required**)
+*   **category** (object, optional)
+*   **photoUrls** (list of string, **required**)
+*   **tags** (list of object, optional)
+*   **status** (string, optional)
+
+Cards used: POST /pet | PUT /pet | POST /pet/{petId}

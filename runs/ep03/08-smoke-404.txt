@@ -1,0 +1,25 @@
+
+Running 1 test using 1 worker
+
+  ✘  1 api-tests/smoke.spec.ts:4:1 › smoke: add a pet (2.1s)
+
+
+  1) api-tests/smoke.spec.ts:4:1 › smoke: add a pet ────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 404
+
+      5 |   const petApi = new PetApi(request);
+      6 |   const response = await petApi.add({ id: 1234567890, name: "Rex", photoUrls: [] });
+    > 7 |   expect(response.status()).toBe(200);
+        |                             ^
+      8 | });
+      9 |
+        at .../swagger-to-agents/api-tests/smoke.spec.ts:7:29
+
+    Error Context: test-results/smoke-smoke-add-a-pet/error-context.md
+
+  1 failed
+    api-tests/smoke.spec.ts:4:1 › smoke: add a pet ─────────────────────────────────────────────────

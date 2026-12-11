@@ -1,0 +1,24 @@
+Question: How do I add a new pet to the store?
+
+0.722  POST /pet
+0.682  POST /store/order
+0.670  PUT /pet
+
+Question: How can I find all pets that are sold?
+
+0.685  GET /pet/findByStatus
+0.673  GET /store/inventory
+0.654  GET /pet/findByTags
+
+Question: How does a user log in?
+
+0.741  GET /user/login
+0.662  GET /user/logout
+0.640  GET /user/{username}
+
+Question: How do I cancel an order?
+
+0.656  DELETE /store/order/{orderId}
+0.599  POST /store/order
+0.583  GET /store/order/{orderId}
+
