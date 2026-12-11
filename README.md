@@ -153,9 +153,9 @@ To run the episode files yourself: put `GEMINI_API_KEY=your-key-here` in `.env`,
 
 ### Run the tests on GitHub (episode 6)
 
-`.github/workflows/api-tests.yml` runs the Playwright API tests on every push to `main`, on every pull request, every night, and from the "Run workflow" button. To get the AI triage note when tests fail, add your key in the repo's **Settings → Secrets and variables → Actions** as `GEMINI_API_KEY`. Without it, the tests still run; you just get no note. Pull requests from forks never get your secrets.
+`.github/workflows/api-tests.yml` runs the Playwright API tests on every push to `main`, on every pull request, and from the "Run workflow" button. The nightly run from the video is in the file too, paused for now (see below): remove the `#` in front of `schedule:` and `cron:` to turn it back on. To get the AI triage note when tests fail, add your key in the repo's **Settings → Secrets and variables → Actions** as `GEMINI_API_KEY`. Without it, the tests still run; you just get no note. Pull requests from forks never get your secrets.
 
-**If a test fails that you didn't touch:** the tests call the public Petstore demo server, which anyone can change and which sometimes breaks. In December 2026, `GET /pet/findByTags` answered 500 for every tag, so "find by tags - success" fails. That is the server, not your setup: check it with `curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1"`. The known API bugs from the videos are listed in `bugs.md`; their tests are tagged to fail on purpose.
+**If a test fails that you didn't touch:** the tests call the public Petstore demo server, which anyone can change and which sometimes breaks. In December 2026, `GET /pet/findByTags` answered 500 for every tag, so "find by tags - success" fails. That is the server, not your setup, and it's why the nightly run is paused. Check it with `curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1"`. The known API bugs from the videos are listed in `bugs.md`; their tests are tagged to fail on purpose.
 
 ### What's in `kit/`
 
