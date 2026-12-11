@@ -1,0 +1,9 @@
+.env
+node_modules/
+data/my-api/
+test-results/
+playwright-report/
+.DS_Store
+my-checks.json
+.env.*
+!.env.example

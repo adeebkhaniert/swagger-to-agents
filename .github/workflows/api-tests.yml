@@ -1,0 +1,40 @@
+# Step 11: run the API tests on GitHub's computers, on every change and every night.
+name: API tests
+
+on:
+  push:
+    branches: [main]          # every change that lands on main
+  pull_request:               # every pull request, before it's merged
+  schedule:
+    - cron: "30 2 * * *"      # every night at 02:30 UTC: the API can change even when our code doesn't
+  workflow_dispatch:          # a "Run workflow" button, to start it by hand
+
+permissions:
+  contents: read              # this workflow may read the code. Nothing else.
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10       # a hard stop, like MAX_STEPS in episode 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright test
+
+      - name: Keep the test report
+        if: always()          # also when tests failed: that's when we need it most
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: playwright-report/
+
+      # Step 12: only when tests failed. The AI gets the key, and nothing else.
+      - name: AI triage note
+        if: failure()
+        run: node src/12-ci-triage.ts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

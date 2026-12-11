@@ -1,0 +1,24 @@
+{
+  "name": "swagger-to-agents",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "setup": "node --env-file-if-exists=.env kit/setup.ts",
+    "ask": "node --env-file-if-exists=.env kit/ask.ts",
+    "chat": "node --env-file-if-exists=.env kit/chat.ts",
+    "check": "node --env-file-if-exists=.env kit/check.ts",
+    "mcp": "node --env-file-if-exists=.env kit/mcp.ts",
+    "test": "node --env-file=.env --test --test-reporter=spec tests/chatbot.test.ts",
+    "test:api": "playwright test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
