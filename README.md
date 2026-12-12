@@ -1,6 +1,6 @@
 # From Swagger to AI test agents
 
-The code for episodes 1–6 of the YouTube series *From Swagger to AI test agents* (YouTube: @adeebkhanqa).
+The code for episodes 1–6 of the YouTube series *From Swagger to AI test agents*. **[Watch the playlist](https://www.youtube.com/playlist?list=PLFE5aZlshbQI)** (7 episodes, every run in the videos is real). Each episode is linked in [the table below](#learn-how-it-works-the-episodes).
 
 Episode 7, the plug-and-play Playwright + Cucumber framework with an AI test agent, has its own repository: [playwright-bdd-ai-framework](https://github.com/adeebkhaniert/playwright-bdd-ai-framework).
 
@@ -138,14 +138,14 @@ claude mcp add api-docs -- node --env-file=/full/path/to/swagger-to-agents/.env 
 
 | Episode | Files | What we build |
 |---|---|---|
-| 1. RAG from Swagger | `src/01` – `src/04` | Load the Swagger file, make cards, turn them into numbers, search by meaning |
-| 2. Chatbot + tests | `src/05`, `src/06`, `tests/chatbot.test.ts` | Answer with Gemini, remember follow-up questions, test the chatbot |
-| 3. Playwright API framework | `src/07-test-ideas.ts`, `playwright.config.ts`, `api-tests/`, `bugs.md` | The AI suggests tests from a card; we review them and build a small Playwright framework that found 2 real API bugs |
-| 4. AI writes the tests | `src/09-write-tests.ts`, `api-tests/store-api.ts`, `api-tests/store.spec.ts`, `ai-test-review.md` | The AI writes a client and tests in our framework's style; we review them before running, fix them, and find 3 more real API bugs |
-| 5. An AI test agent | `src/10-agent.ts`, `api-tests/pet-more.spec.ts` | An agent that writes tests, runs them, checks by hand and files bugs, in a loop. It must ask before it changes anything, and shows you exactly what it wants to change. We review every step, and it finds 3 more real API bugs. Also: the cards now show bodies that aren't JSON, like a file upload (`src/02-make-cards.ts`) |
-| 6. Tests in CI | `.github/workflows/api-tests.yml`, `playwright.config.ts`, `src/12-ci-triage.ts` | The API tests run on GitHub on every change, on every pull request and every night. When tests fail, an AI writes a triage note for a human: it has no tools, and the workflow may only read the code. Also bug 9 (two tags separated by a comma find nothing) |
+| [1. RAG from Swagger](https://youtu.be/X8hc05ckH7Q) | `src/01` – `src/04` | Load the Swagger file, make cards, turn them into numbers, search by meaning |
+| [2. Chatbot + tests](https://youtu.be/wSXB8yFCX7c) | `src/05`, `src/06`, `tests/chatbot.test.ts` | Answer with Gemini, remember follow-up questions, test the chatbot |
+| [3. Playwright API framework](https://youtu.be/ItVOuxrJPVA) | `src/07-test-ideas.ts`, `playwright.config.ts`, `api-tests/`, `bugs.md` | The AI suggests tests from a card; we review them and build a small Playwright framework that found 2 real API bugs |
+| [4. AI writes the tests](https://youtu.be/Ki_5fSZluzA) | `src/09-write-tests.ts`, `api-tests/store-api.ts`, `api-tests/store.spec.ts`, `ai-test-review.md` | The AI writes a client and tests in our framework's style; we review them before running, fix them, and find 3 more real API bugs |
+| [5. An AI test agent](https://youtu.be/YBcWsasfr6w) | `src/10-agent.ts`, `api-tests/pet-more.spec.ts` | An agent that writes tests, runs them, checks by hand and files bugs, in a loop. It must ask before it changes anything, and shows you exactly what it wants to change. We review every step, and it finds 3 more real API bugs. Also: the cards now show bodies that aren't JSON, like a file upload (`src/02-make-cards.ts`) |
+| [6. Tests in CI](https://youtu.be/PYLyZEmoyGo) | `.github/workflows/api-tests.yml`, `playwright.config.ts`, `src/12-ci-triage.ts` | The API tests run on GitHub on every change, on every pull request and every night. When tests fail, an AI writes a triage note for a human: it has no tools, and the workflow may only read the code. Also bug 9 (two tags separated by a comma find nothing) |
 | Extra (no video) | `kit/` | The plug-and-play version of episodes 1–2: any API, any AI model, MCP for Copilot |
-| 7. Playwright + Cucumber + AI agent | [separate repo](https://github.com/adeebkhaniert/playwright-bdd-ai-framework) | The framework you plug into your own project; the agent plans, you approve, the code checks every file |
+| [7. Playwright + Cucumber + AI agent](https://youtu.be/7p9BfelXhEo) | [separate repo](https://github.com/adeebkhaniert/playwright-bdd-ai-framework) | The framework you plug into your own project; the agent plans, you approve, the code checks every file |
 
 The `src/` files use the Petstore API and Gemini, to keep the lessons simple. The `kit/` folder is the same idea, but every setting comes from `.env`.
 
@@ -155,7 +155,7 @@ To run the episode files yourself: put `GEMINI_API_KEY=your-key-here` in `.env`,
 
 `.github/workflows/api-tests.yml` runs the Playwright API tests on every push to `main`, on every pull request, and from the "Run workflow" button. The nightly run from the video is in the file too, paused for now (see below): remove the `#` in front of `schedule:` and `cron:` to turn it back on. To get the AI triage note when tests fail, add your key in the repo's **Settings → Secrets and variables → Actions** as `GEMINI_API_KEY`. Without it, the tests still run; you just get no note. Pull requests from forks never get your secrets.
 
-**If a test fails that you didn't touch:** the tests call the public Petstore demo server, which anyone can change and which sometimes breaks. In December 2026, `GET /pet/findByTags` answered 500 for every tag, so "find by tags - success" fails. That is the server, not your setup, and it's why the nightly run is paused. Check it with `curl "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=tag1"`. The known API bugs from the videos are listed in `bugs.md`; their tests are tagged to fail on purpose.
+**If a test fails that you didn't touch:** the tests call the public Petstore demo server, which anyone can change and which sometimes breaks. In December 2026 some of its endpoints answered 500 for days at a time (`GET /pet/findByTags`, then `GET /store/inventory`), so the tests for those endpoints fail. That is the server, not your setup, and it's why the nightly run is paused. Check it with `curl -i https://petstore3.swagger.io/api/v3/store/inventory`. The known API bugs from the videos are listed in `bugs.md`; their tests are tagged to fail on purpose.
 
 ### The run logs (`runs/`)
 
